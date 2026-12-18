@@ -1,0 +1,12 @@
+# Private data never lives in a repo (decision 0011): a safety net for the folders setup asks about
+/Data/
+/Vaults/
+# Personal notes
+STATUS.md
+# Tools and caches
+.venv/
+node_modules/
+__pycache__/
+.pytest_cache/
+.ruff_cache/
+.idea/

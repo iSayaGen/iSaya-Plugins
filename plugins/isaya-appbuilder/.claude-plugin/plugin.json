@@ -1,0 +1,7 @@
+{
+  "name": "isaya-appbuilder",
+  "version": "0.2.1",
+  "description": "isaya-appbuilder: an orchestrator skill that builds an app with five tiered helper agents (light, medium, careful, heavy, fable), with plan, design gate, tight briefs and a review of every helper.",
+  "author": { "name": "iSayaGen" },
+  "license": "MIT"
+}

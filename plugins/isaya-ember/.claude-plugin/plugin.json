@@ -1,0 +1,8 @@
+{
+  "name": "isaya-ember",
+  "version": "0.1.0",
+  "description": "iSaya Ember: a band above the prompt with 5H and 7D usage left, cache warm or cold, a per-session keepwarm switch, and a usage tool for agents.",
+  "author": { "name": "iSayaGen" },
+  "license": "MIT",
+  "types": "./types/index.d.ts"
+}

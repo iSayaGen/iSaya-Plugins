@@ -1,0 +1,22 @@
+{
+  "name": "isaya-plugins",
+  "description": "The iSaya plugins for Claude Code: iSaya Ember, iSaya Progress and isaya-appbuilder.",
+  "owner": { "name": "iSayaGen" },
+  "plugins": [
+    {
+      "name": "isaya-ember",
+      "source": "./plugins/isaya-ember",
+      "description": "A usage band above the prompt, a per-session keepwarm switch, and a usage tool for agents."
+    },
+    {
+      "name": "isaya-progress",
+      "source": "./plugins/isaya-progress",
+      "description": "A build progress bar and an agents panel for orchestrated builds."
+    },
+    {
+      "name": "isaya-appbuilder",
+      "source": "./plugins/isaya-appbuilder",
+      "description": "An orchestrator skill and five tiered helper agents for building apps."
+    }
+  ]
+}
