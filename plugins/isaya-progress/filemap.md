@@ -7,6 +7,7 @@ Update this file when files or exports change.
 | `.gitignore` | Keeps status, design, local config, dependencies and the engine-laid types out of git |
 | `icon.svg` | The project icon (hexagon family, ecosystem decision 0008); text stays outlines |
 | `README.md` | What the mod is, install, test |
+| `CHEATSHEET.md` | Every command with its explanation |
 | `ARCHITECTURE.md` | Modules, hooks used and entry points |
 | `LICENSE.md` | MIT, holder iSayaGen |
 | `filemap.md` | This file: tracked files and module contracts |

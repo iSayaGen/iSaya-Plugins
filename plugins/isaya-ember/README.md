@@ -51,16 +51,32 @@ your usage shows after the first reply.
 
 ## Use
 
-Use the buttons beside the band (desktop app), or the command:
+The band shows your usage by itself. In the desktop app, buttons beside it open the details and switch keepwarm. The
+command below works in the terminal too.
+
+## Commands and settings
+
+The commands on one small page: [CHEATSHEET.md](CHEATSHEET.md).
 
 | Command | What it does |
 |---|---|
-| `/isaya-ember status` | usage left, cache state and keepwarm |
+| `/isaya-ember` | lists all options |
+| `/isaya-ember status` | shows usage left, cache state, keepwarm and the default for new sessions |
 | `/isaya-ember warm` | keepwarm on until the 5-hour reset |
-| `/isaya-ember warm 8h` | keepwarm on for 8 hours, across the reset (also `12h`) |
+| `/isaya-ember warm 8h` | keepwarm on for 8 hours, across the reset |
+| `/isaya-ember warm 12h` | keepwarm on for 12 hours, across the reset |
 | `/isaya-ember warm off` | keepwarm off |
-| `/isaya-ember reserve off` | no reserve and no guard in this session (`on` brings them back) |
-| `/isaya-ember default on` | new sessions start with keepwarm on (`off` undoes it) |
+
+| Setting | At first | Change it with | Applies to |
+|---|---|---|---|
+| Keepwarm in new sessions | off | `/isaya-ember default on` or `default off` | every session you start from then on |
+| Reserve and guard | on | `/isaya-ember reserve off` or `reserve on` | this session |
+
+| Button (desktop app) | What it does |
+|---|---|
+| **Show** / **Hide** | opens or folds the details |
+| **Turn on** / **Turn off** | keepwarm for this session, in the open details |
+| **8h** | keepwarm for 8 hours; press again to go back to the 5-hour reset |
 
 Agents get two tools: `mcp__isaya-ember__usage` (read only) and `mcp__isaya-ember__keepwarm` (off only).
 

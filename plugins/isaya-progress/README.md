@@ -54,13 +54,32 @@ Then start a new Claude Code session, or run `/reload-plugins` in an open one.
 
 Run a build: the bar appears when the plan is reported, and a finished build stays for 15 minutes.
 
+## Commands and settings
+
+The commands on one small page: [CHEATSHEET.md](CHEATSHEET.md).
+
 | Command | What it does |
 |---|---|
-| `/isaya-progress` | shows or hides the Agents panel (`open`, `close`) |
-| `/isaya-progress clear` | removes a finished build |
-| `/isaya-progress colour` | switches the bar between lavender and heat |
+| `/isaya-progress` | shows or hides the Agents panel |
+| `/isaya-progress open` | shows the Agents panel |
+| `/isaya-progress close` | hides the Agents panel |
+| `/isaya-progress clear` | removes a finished build (a running one stays) |
 
-**Using it with your own orchestrator.** Agents report through two tools:
+| Setting | At first | Change it with | Applies to |
+|---|---|---|---|
+| Bar colour | lavender | `/isaya-progress colour` switches it; `colour lavender` or `colour heat` sets it | all sessions |
+
+| Button (desktop app) | What it does |
+|---|---|
+| the percent on the bar | switches the bar colour |
+| **Panel** | shows or hides the Agents panel |
+| **✕** | hides the bar and the panel; removes a finished build |
+| **▾ Finished**, **▾ Planned** | fold or unfold that part of the panel |
+| **Clear** | removes a finished build |
+
+## For your own orchestrator
+
+Agents report through two tools:
 
 | Tool | Who calls it | Fields |
 |---|---|---|

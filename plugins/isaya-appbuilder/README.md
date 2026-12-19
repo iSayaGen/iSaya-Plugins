@@ -55,13 +55,24 @@ Then start a new session: agents load when a session starts.
 
 ## Use
 
-In Claude Code:
+Start it in Claude Code with the command below. Answer its questions, check the plan, say yes. It asks before it commits
+and never pushes.
 
-```
-/isaya-appbuilder:isaya-appbuilder <what to build>
-```
+## Commands and settings
 
-Answer its questions, check the plan, say yes. It asks before it commits and never pushes.
+The commands on one small page: [CHEATSHEET.md](CHEATSHEET.md).
+
+| Command | What it does |
+|---|---|
+| `/isaya-appbuilder:isaya-appbuilder <what to build>` | plans and builds an app or a large feature with the five helpers |
+
+There is no settings file. You decide in the chat, for each build:
+
+| What you can change | When |
+|---|---|
+| The tasks, and the model and effort of each one | when it shows the plan, before anything starts |
+| The design | before any screen is built: name a design, or pick from its mockup |
+| A few permissions for the helpers, so they don't stop to ask | before the first helper; added only if you agree |
 
 Optional companions:
 
